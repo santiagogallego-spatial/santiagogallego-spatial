@@ -47,5 +47,5 @@ This GitHub profile contains:
 
 ## 📫 Contact
 - Email: santiago.gallego.spatial@gmail.com
-- LinkedIn: *(add link once ready)*
+- LinkedIn: www.linkedin.com/in/santiago-gallego-spatial
 
