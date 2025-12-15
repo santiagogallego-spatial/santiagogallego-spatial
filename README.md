@@ -1,16 +1,51 @@
-## Hi there 👋
+# Santiago Gallego
 
-<!--
-**santiagogallego-spatial/santiagogallego-spatial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### GIS & Spatial Data Analyst | R • Python • PostGIS
 
-Here are some ideas to get you started:
+Spatial data analyst with a strong background in Geographic Information Systems (GIS), spatial analysis, applied statistics, and environmental and agricultural modeling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work with geospatial data to support decision-making in agriculture, land-use planning, and environmental analysis, combining GIS tools with reproducible workflows in R and Python.
+
+---
+
+## 🧠 Core Skills
+
+- Spatial analysis & geoprocessing (QGIS, R, PostGIS)
+- Spatial databases (PostgreSQL + PostGIS)
+- Statistical analysis & reproducible research (R, Python)
+- Agricultural suitability and land-use analysis
+- Experimental design and applied data analysis
+- Spatial data automation and workflows
+
+---
+
+## 🛠️ Tools & Technologies
+
+- **GIS:** QGIS, PostGIS  
+- **Programming:** R, Python  
+- **Databases:** PostgreSQL, PostGIS  
+- **Data:** Spatial statistics, environmental and agricultural datasets  
+- **Version control:** Git & GitHub  
+
+---
+
+## 📂 What you will find here
+
+This GitHub profile contains:
+- Reproducible spatial analysis projects
+- GIS workflows and scripts
+- Spatial database examples (PostGIS)
+- Applied projects in agriculture and environmental analysis
+
+---
+
+## 🌍 Languages
+- Spanish (native)
+- English (professional working proficiency)
+
+---
+
+## 📫 Contact
+- Email: santiago.gallego.spatial@gmail.com
+- LinkedIn: *(add link once ready)*
+
