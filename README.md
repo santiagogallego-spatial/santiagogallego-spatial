@@ -10,7 +10,7 @@ I work with geospatial data to support decision-making in agriculture, land-use 
 
 ## 🧠 Core Skills
 
-- Spatial analysis & geoprocessing (QGIS, R, PostGIS)
+- Spatial analysis & geoprocessing (QGIS, R, Python, PostGIS)
 - Spatial databases (PostgreSQL + PostGIS)
 - Statistical analysis & reproducible research (R, Python)
 - Agricultural suitability and land-use analysis
